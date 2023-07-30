@@ -1,1 +1,1 @@
-[项目背景](项目背景) - [概述](概述) - [系统](系统) - [DEMO](DEMO) - [FAQ](FAQ) - [TODO](TODO)
+[wiki](https://github.com/byrnexu/bq/wiki)
