@@ -1,1 +1,1 @@
-[wiki](https://github.com/byrnexu/bq/wiki)
+**[wiki](https://github.com/byrnexu/bq/wiki)**
