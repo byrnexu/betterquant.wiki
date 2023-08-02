@@ -1,1 +1,1 @@
-**[wiki](https://github.com/byrnexu/bq/wiki)**
+请参考 **[wiki](https://github.com/byrnexu/bq/wiki)**
